@@ -67,7 +67,7 @@ def test_tables_share_their_surfaces():
     C = {r['surface_id'] for r in read('circular_surfaces.csv')}
     assert len(S) == 2314 and len(C) == 716 and not S & C
     assert {r['surface_id'] for r in read('stripe_errors.csv')} == S == {r['surface_id'] for r in read('edge_shares.csv')}
-    for f in ('finite_arrays.csv', 'band_designs.csv', 'fem_runs.csv'):
+    for f in ('finite_arrays.csv', 'band_designs.csv', 'fem_runs.csv', 'fem_first_group.csv'):
         assert all(r['surface_id'] in S or r['surface_id'].startswith('example') for r in read(f)), f
 
 

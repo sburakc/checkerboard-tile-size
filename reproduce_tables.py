@@ -85,7 +85,7 @@ first = np.array([r['group'] == '1' for r in S])
 a_all, P_all, dev_all, R0_all = np.r_[a, ac], np.r_[P, Pc], np.r_[dev, devc], np.r_[abs(R0), abs(R0c)]
 f_all = P_all > 0.1
 g_all = np.r_[gs, gc + 10**6]
-print('Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.0.0)')
+print('Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.1.0)')
 
 section('Section 2: phase rule')
 rounds('Sec. 2.2: 2 arcsin(10^(-1/2)) (deg)', '36.9', 2 * math.degrees(math.asin(10**-0.5)))
@@ -209,6 +209,12 @@ rounds('Table 2: largest difference of the specular power', '0.0147', abs(pf - p
 equal('Sec. 3.3: same decision', 41, int(same.sum()))
 v = abs(np.r_[dB(pf[~same]), dB(pmm[~same])] - 10).max()
 holds('Sec. 3.3: the other three lie near the limit (dB)', '<= 0.6', '%.2f' % v, v <= 0.6)
+G24 = read('fem_first_group.csv')
+gf, gm = num(G24, 'power_fem'), num(G24, 'power_moment_method')
+equal('Sec. 3.3, Table 2: surfaces of the first group solved with finite elements', 24, len(G24))
+rounds('Table 2: median difference of the specular power, first group', '0.0014', np.median(abs(gf - gm)))
+rounds('Table 2: largest difference of the specular power, first group', '0.0188', abs(gf - gm).max())
+equal('Sec. 3.3: same decision in the first group', 24, int(((gf > 0.1) == (gm > 0.1)).sum()))
 Q = {}
 for r in read('fem_small_surfaces.csv'):
     Q.setdefault((r['cells_of'], r['n']), []).append(r)

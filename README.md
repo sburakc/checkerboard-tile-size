@@ -1,6 +1,6 @@
 # Tile size and the 180° ± 37° phase rule of checkerboard metasurfaces: data and code
 
-Suleyman Burak Celik, Secretariat of Defence Industries (SSB), ORCID [0000-0001-9081-1146](https://orcid.org/0000-0001-9081-1146). Version 1.0.0. DOI: [10.5281/zenodo.25760832](https://doi.org/10.5281/zenodo.25760832).
+Suleyman Burak Celik, Secretariat of Defence Industries (SSB), ORCID [0000-0001-9081-1146](https://orcid.org/0000-0001-9081-1146). Version 1.1.0. DOI: [10.5281/zenodo.25769219](https://doi.org/10.5281/zenodo.25769219).
 
 ![One surface, the phase rule and the phase margin](overview.png)
 
@@ -61,7 +61,7 @@ Each line of `reproduce_tables.py` shows the place, the printed value, the value
 | Eq. (4), Sec. 4.3, shares of the patches | `edge_shares.csv` | `code/patch_shares.py` |
 | Table 1 | `published_tiles.csv` | |
 | Secs. 3, 4.1, 4.2, Figs. 2, 3 | `square_surfaces.csv`, `circular_surfaces.csv` | `code/square_solver.py`, `code/circular_solver.py` |
-| Sec. 3.3, Table 2 | `second_code_comparison.csv`, `fem_runs.csv`, `fem_small_surfaces.csv` | `code/second_code.py`, `code/finite_element.py` |
+| Sec. 3.3, Table 2 | `second_code_comparison.csv`, `fem_runs.csv`, `fem_first_group.csv`, `fem_small_surfaces.csv` | `code/second_code.py`, `code/finite_element.py` |
 | Sec. 4.3, Fig. 4 | `stripe_errors.csv` | `code/stripe_solver.py` |
 | Sec. 4.4, Fig. 5 | `wave_families.csv`, `wave_series.csv`, `guided_waves.csv`, `wave_periods.csv` | `code/stripe_solver.py`, `code/guided_waves.py`, `code/wave_analysis.py` |
 | Sec. 4.5, Fig. 6, Table 3 | `square_surfaces.csv`, `circular_surfaces.csv`, `failure_sensitivity.csv` | `phase_margin.py`, `reproduce_tables.py` |

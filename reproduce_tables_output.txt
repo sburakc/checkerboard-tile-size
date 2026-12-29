@@ -1,4 +1,4 @@
-Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.0.0)
+Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.1.0)
 
 --- Section 2: phase rule
 PASS Sec. 2.2: 2 arcsin(10^(-1/2)) (deg)                                                      printed 36.9             found 36.870
@@ -62,6 +62,10 @@ PASS Sec. 3.3, Table 2: median difference of the specular power                 
 PASS Table 2: largest difference of the specular power                                        printed 0.0147           found 0.014704
 PASS Sec. 3.3: same decision                                                                  printed 41               found 41
 PASS Sec. 3.3: the other three lie near the limit (dB)                                        printed <= 0.6           found 0.51
+PASS Sec. 3.3, Table 2: surfaces of the first group solved with finite elements               printed 24               found 24
+PASS Table 2: median difference of the specular power, first group                            printed 0.0014           found 0.001367
+PASS Table 2: largest difference of the specular power, first group                           printed 0.0188           found 0.018812
+PASS Sec. 3.3: same decision in the first group                                               printed 24               found 24
 PASS Sec. 3.3: cases for which the extrapolation is possible                                  printed 7                found 7
 PASS Sec. 3.3: largest difference after the extrapolation                                     printed < 0.001          found 0.00084
 
@@ -271,4 +275,4 @@ PASS Fig. 1: angle of the diagonal lobes (deg)                                  
 PASS Fig. 1(b): shares of all patches in the period                                           printed 100 %            found 100.000000
 PASS Sec. 5: the margin accepts no pair at this size                                          printed none             found None
 
-249 of 249 checks PASS, 0 FAIL  (1.5 s)
+253 of 253 checks PASS, 0 FAIL  (1.5 s)
