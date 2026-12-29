@@ -1,0 +1,274 @@
+Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.0.0)
+
+--- Section 2: phase rule
+PASS Sec. 2.2: 2 arcsin(10^(-1/2)) (deg)                                                      printed 36.9             found 36.870
+PASS Sec. 4.1: exact window (deg)                                                             printed 36.87            found 36.8699
+PASS Sec. 2.2: |R0| = sin(deviation/2) for the lossless surfaces                              printed equal            found 4.4e-16
+PASS Eq. (6): |R0| from magnitudes and phases, all square surfaces                            printed equal            found 3.1e-16
+PASS Eq. (4): identity residual, all square surfaces                                          printed exact            found 6.1e-16
+PASS Eq. (5): |R| <= |R0| + |delta|, 3030 surfaces                                            printed holds            found yes
+
+--- Section 3.1 and 3.2: convergence and set of surfaces
+PASS Abstract, Sec. 1, 3.2: all surfaces                                                      printed 3030             found 3030
+PASS Sec. 3.1: square-patch surfaces                                                          printed 2314             found 2314
+PASS Sec. 3.2: circular-patch surfaces                                                        printed 716              found 716
+PASS Sec. 3.2: first group                                                                    printed 1314             found 1314
+PASS Sec. 3.1: median difference between five and seven functions (1e-5)                      printed 7                found 6.62
+PASS Sec. 3.1: largest difference between five and seven functions                            printed 0.0028           found 0.002800
+PASS Sec. 3.1: decisions changed between five and seven functions                             printed 3                found 3
+PASS Sec. 3.1: circular surfaces solved with degrees 7 and 9                                  printed 216              found 216
+PASS Sec. 3.1: largest difference between degrees 7 and 9                                     printed 0.0003           found 0.000331
+PASS Sec. 3.1: decisions changed between degrees 7 and 9                                      printed 0                found 0
+PASS Sec. 3.1: total power of the lossless surfaces                                           printed 1                found deviation 1.1e-12
+PASS Sec. 3.2: period (square), from                                                          printed 0.23             found 0.2335
+PASS Sec. 3.2: period (square), to                                                            printed 0.33             found 0.3330
+PASS Sec. 3.2: thickness, from                                                                printed 0.03             found 0.0303
+PASS Sec. 3.2: thickness, to                                                                  printed 0.10             found 0.1000
+PASS Sec. 3.2: small patch width / p, from                                                    printed 0.30             found 0.3002
+PASS Sec. 3.2: small patch width / p, to                                                      printed 0.84             found 0.8433
+PASS Sec. 3.2: large patch width / p, from                                                    printed 0.60             found 0.6048
+PASS Sec. 3.2: large patch width / p, to                                                      printed 0.96             found 0.9567
+PASS Sec. 3.2: period (circular), from                                                        printed 0.20             found 0.2003
+PASS Sec. 3.2: period (circular), to                                                          printed 0.33             found 0.3331
+PASS Sec. 3.2: small diameter / p, from                                                       printed 0.30             found 0.3027
+PASS Sec. 3.2: small diameter / p, to                                                         printed 0.84             found 0.8433
+PASS Sec. 3.2: large diameter / p, from                                                       printed 0.74             found 0.7445
+PASS Sec. 3.2: large diameter / p, to                                                         printed 0.96             found 0.9599
+PASS Sec. 3.2: permittivity between                                                           printed 2.2 and 4.4      found 2.201, 4.397
+PASS Sec. 3.2: loss tangents                                                                  printed 0, 0.01          found 0, 0.01
+PASS Sec. 3.2: phase deviation of all surfaces                                                printed <= 37            found 36.983
+PASS Sec. 3.2: n of the first group                                                           printed [4, 5, 6]        found [4, 5, 6]
+PASS Sec. 3.2: tile size of the first group                                                   printed 1 to 1.5         found 1.0007, 1.4995
+PASS Sec. 3.2: pairs of cells in the first group                                              printed 390              found 390
+PASS Sec. 3.2: tiles of the first group above 1/sqrt(2) and with at least four periods        printed all              found min a 1.001, min n 4
+PASS Sec. 3.2: families of the second group                                                   printed 200              found 200
+PASS Sec. 3.2: one surface in every interval of 0.5 between 1.5 and 4                         printed all              found yes
+PASS Sec. 3.2: circular surfaces below 1.5                                                    printed 216              found 216
+PASS Sec. 3.2: tile size of the circular surfaces                                             printed 1 to 4           found 1.0054, 3.9945
+
+--- Section 3.3 and Table 2: verification
+PASS Table 2: stripe surfaces solved with the second code                                     printed 10               found 10
+PASS Table 2: largest difference of the stripe errors                                         printed 0.0085           found 0.008472
+PASS Table 2: circular surfaces                                                               printed 4                found 4
+PASS Table 2: largest difference of the specular power, circular patches                      printed 0.0006           found 0.000589
+PASS Table 2: circular cells                                                                  printed 8                found 8
+PASS Table 2: largest difference of the cell phase (deg)                                      printed 0.04             found 0.0386
+PASS Table 2: surfaces at oblique incidence                                                   printed 12               found 12
+PASS Sec. 3.3: same decision at oblique incidence, first spectral sum                         printed 12               found 12
+PASS Sec. 3.3: same decision at oblique incidence                                             printed 12               found 12
+PASS Table 2: largest difference of the specular power, oblique incidence                     printed 0.0074           found 0.007361
+PASS Sec. 3.3, Table 2: surfaces solved with finite elements                                  printed 44               found 44
+PASS Sec. 3.3, Table 2: median difference of the specular power                               printed 0.0023           found 0.002264
+PASS Table 2: largest difference of the specular power                                        printed 0.0147           found 0.014704
+PASS Sec. 3.3: same decision                                                                  printed 41               found 41
+PASS Sec. 3.3: the other three lie near the limit (dB)                                        printed <= 0.6           found 0.51
+PASS Sec. 3.3: cases for which the extrapolation is possible                                  printed 7                found 7
+PASS Sec. 3.3: largest difference after the extrapolation                                     printed < 0.001          found 0.00084
+
+--- Section 4.1 and Figure 2: how often does the phase rule fail
+PASS Abstract, Sec. 1, 4.1, 6: failures in the first group                                    printed 676              found 676
+PASS Sec. 4.1: failures in the first group (%)                                                printed 51.4             found 51.446
+PASS Sec. 4.1: deviations within 20 deg (%)                                                   printed 41               found 41.26
+PASS Sec. 4.1: deviations within 5 deg (%)                                                    printed 39               found 39.04
+PASS Sec. 4.1: 95% interval, pairs resampled, lower limit (%)                                 printed 47.7             found 47.745
+PASS Sec. 4.1: 95% interval, upper limit (%)                                                  printed 55.1             found 55.116
+PASS Sec. 4.1: failures for a limit of 9 dB (%)                                               printed 40               found 40.33
+PASS Sec. 4.1: failures for a limit of 8 dB (%)                                               printed 25               found 25.42
+PASS Sec. 4.1: surfaces between 36.87 and 37 deg                                              printed 4                found 4
+PASS Sec. 4.1: without them, failures                                                         printed 674              found 674
+PASS Sec. 4.1: without them, surfaces                                                         printed 1310             found 1310
+PASS Sec. 4.1: failures of the circular patches below 1.5                                     printed 118              found 118
+PASS Sec. 4.1: 37 deg window, failures between 3.5 and 4 (%)                                  printed 8                found 8.00
+PASS Sec. 4.1: 20 deg window, failures above 2.5                                              printed 0                found 0
+PASS Sec. 4.1: pairs of surfaces with n and n + 1                                             printed 535              found 535
+PASS Sec. 4.1: the larger tile is better                                                      printed 395              found 395
+PASS Sec. 4.1, 5: the smaller tile meets 10 dB and the larger one fails                       printed 31               found 31
+PASS Sec. 4.1: example with a phase difference of 180 deg, tile size                          printed 1.12             found 1.1200
+PASS Sec. 4.1: example, reduction (dB)                                                        printed 12.5             found 12.482
+PASS Sec. 4.1: same decision with finite elements                                             printed same             found 12.45 dB
+PASS Sec. 4.1: example with a phase difference of 180 deg, tile size                          printed 1.40             found 1.4000
+PASS Sec. 4.1: example, reduction (dB)                                                        printed 8.0              found 8.013
+PASS Sec. 4.1: same decision with finite elements                                             printed same             found 8.13 dB
+
+--- Section 4.2 and Figure 3: envelope of the coupling error
+PASS Sec. 4.2: 95% level, square patches                                                      printed 0.500            found 0.49984
+PASS Abstract, Sec. 1, 6: constant for square patches                                         printed 0.50             found 0.4998
+PASS Sec. 4.2: 95% level, circular patches                                                    printed 0.506            found 0.50607
+PASS Abstract, Sec. 1, 6: constant for circular patches                                       printed 0.51             found 0.5061
+PASS Sec. 4.2: 95% interval, pairs resampled, lower limit                                     printed 0.483            found 0.48279
+PASS Sec. 4.2: 95% interval, upper limit                                                      printed 0.512            found 0.51158
+PASS Sec. 4.2: seven intervals, square patches, smallest                                      printed 0.458            found 0.45827
+PASS Sec. 4.2: seven intervals, square patches, largest                                       printed 0.540            found 0.53989
+PASS Sec. 4.2: seven intervals, circular patches, smallest                                    printed 0.418            found 0.41797
+PASS Sec. 4.2: seven intervals, circular patches, largest                                     printed 0.547            found 0.54718
+PASS Sec. 4.2: level of the lossless surfaces                                                 printed 0.524            found 0.52350
+PASS Sec. 4.2: level for a loss tangent of 0.01                                               printed 0.460            found 0.45958
+PASS Sec. 4.2: tiles above 1.58                                                               printed 0.523            found 0.52266
+PASS Sec. 4.2: tiles above 1.58, lossless                                                     printed 0.561            found 0.56054
+
+--- Section 4.3 and Figure 4: tile edges
+PASS Eq. (8): stored prediction = |R0 + delta_x + delta_y|^2                                  printed equal            found 1.7e-16
+PASS Sec. 4.3, 5: balanced accuracy of the stripe sum, all surfaces (%)                       printed 85               found 84.97
+PASS Sec. 4.3: balanced accuracy for a >= 1.5 (%)                                             printed 93               found 93.03
+PASS Sec. 4.3: balanced accuracy of the cell phases alone (%)                                 printed 50               found 50.05
+PASS Sec. 4.3: surfaces with n >= 6                                                           printed 1103             found 1103
+PASS Sec. 4.3: net share of the edge patches, median (%)                                      printed 141              found 140.86
+PASS Sec. 4.3: area of the edge patches, median (%)                                           printed 36               found 36.00
+PASS Sec. 4.3: magnitude of the disturbance almost uniform (edge share / area share)          printed about 1          found 1.04
+
+--- Section 4.4 and Figure 5: oscillation with the tile size
+PASS Sec. 4.4: families                                                                       printed 35               found 35
+PASS Sec. 4.4: tile size from                                                                 printed 4                found 4.01
+PASS Sec. 4.4: tile size to                                                                   printed 16               found 16.00
+PASS Sec. 4.4: guided waves with a twice finer search                                         printed same             found yes
+PASS Sec. 4.4: periods recomputed from the series = stored periods                            printed equal            found 0.0e+00
+PASS Sec. 4.4: series                                                                         printed 70               found 70
+PASS Sec. 4.4: half of the resolution of the transform, largest                               printed 0.042            found 0.04231
+PASS Sec. 4.4: series at the light line                                                       printed 22               found 22
+PASS Sec. 4.4, Fig. 5(b): other series                                                        printed 48               found 48
+PASS Sec. 4.4, Fig. 5(b): agreement of lambda/T and beta/k                                    printed 43               found 43
+PASS Sec. 4.4: the other five belong to the stripes along x                                   printed 5 of 5           found 5 of 5
+PASS Sec. 4.4: random assignment, average agreement (%)                                       printed 27               found 27.35
+PASS Sec. 4.4: random trials which reach 43                                                   printed none of 10 000   found 0 (largest 23)
+PASS Sec. 4.4: series whose cells support a guided wave                                       printed 55               found 55
+PASS Sec. 4.4: variation explained by the first-order terms, median (%)                       printed 61               found 61.07
+PASS Sec. 4.4: with the combined phases up to the fourth order (%)                            printed 95               found 95.17
+PASS Sec. 4.4: each tile size predicted from the other ones (%)                               printed 94               found 94.23
+PASS Sec. 4.4: the same with beta changed by 4% (%), at most                                  printed 8                found 7.94
+PASS Sec. 4.4: with the constants of another family, median explained share (%)               printed <= 0             found -14
+PASS Sec. 4.4: families whose oscillation decreases with loss                                 printed 35               found 35
+PASS Sec. 4.4, Fig. 5(c): oscillation, lossy / lossless, median                               printed 0.13             found 0.1336
+PASS Sec. 4.4, Fig. 5(c): mean, lossy / lossless, median                                      printed 0.80             found 0.7965
+PASS Fig. 5(a): median family B17, period                                                     printed 0.2417           found 0.241656
+PASS Fig. 5(a): median family B17, thickness                                                  printed 0.0629           found 0.062945
+PASS Fig. 5(a): median family B17, permittivity                                               printed 3.034            found 3.03368
+PASS Fig. 5(a): median family B17, w1_over_p                                                  printed 0.3356           found 0.335580
+PASS Fig. 5(a): median family B17, w2_over_p                                                  printed 0.8342           found 0.834219
+
+--- Section 4.5, Figure 6 and Table 3: phase margin
+PASS Sec. 4.5: margin for a = 2 (deg)                                                         printed 7.6              found 7.595
+PASS Sec. 4.5: margin for a = 3 (deg)                                                         printed 17               found 17.20
+PASS Sec. 4.5: margin for a = 4 (deg)                                                         printed 22               found 22.05
+PASS Abstract, Sec. 4.2, 4.5, 6: smallest accepted tile                                       printed 1.58             found 1.5811
+PASS Sec. 4.5: 10^(-1/2)                                                                      printed 0.316            found 0.31623
+PASS Abstract, Sec. 4.5, 6: accepted surfaces                                                 printed 562              found 562
+PASS Abstract, Sec. 4.5, 6: accepted surfaces which meet 10 dB                                printed 560              found 560
+PASS Sec. 4.5: failures with square / circular patches                                        printed 1/1              found 1/1
+PASS Sec. 4.5: accepted circular surfaces                                                     printed 210              found 210
+PASS Sec. 4.5: accepted surfaces below 2.5                                                    printed 118              found 118
+PASS Sec. 4.5: failures below 2.5                                                             printed 2                found 2
+PASS Sec. 4.5: accepted surfaces above 2.5                                                    printed 444              found 444
+PASS Sec. 4.5: failures above 2.5                                                             printed 0                found 0
+PASS Sec. 4.5: accepted pairs of square cells                                                 printed 102              found 102
+PASS Sec. 4.5: pairs of square cells which fail                                               printed 1                found 1
+PASS Sec. 4.5: one-sided 95% limit of the failure rate, square (%)                            printed 4.6              found 4.566
+PASS Sec. 4.5: accepted pairs of circular cells                                               printed 65               found 65
+PASS Sec. 4.5: pairs of circular cells which fail                                             printed 1                found 1
+PASS Sec. 4.5: one-sided 95% limit of the failure rate, circular (%)                          printed 7.1              found 7.091
+PASS Sec. 4.5: lossy square patches, largest | |R0| - sin(deviation/2) |                      printed 0.045            found 0.04448
+PASS Sec. 4.5: accepted with |R0|                                                             printed 564              found 564
+PASS Sec. 4.5: accepted with |R0|, the same two fail                                          printed 2                found 2
+PASS Sec. 4.5: lossy surfaces among the accepted ones                                         printed 246              found 246
+PASS Sec. 4.5: failures among them                                                            printed 0                found 0
+PASS Sec. 4.5: phase deviation of the two failures (deg), lossless                            printed < 1              found 0.55, 0.73
+PASS Sec. 4.5: reduction of the square failure (dB)                                           printed 9.8              found 9.841
+PASS Sec. 4.5: reduction of the circular failure (dB)                                         printed 9.0              found 8.996
+PASS Sec. 4.5: new diffraction orders when the wavelength is decreased by (%)                 printed 0.9              found 0.851
+PASS Sec. 4.5: circular failure, wavelength increased by 1% (dB)                              printed 16.9             found 16.880
+PASS Sec. 4.5: circular failure, wavelength decreased by 2% (dB)                              printed 15.5             found 15.510
+PASS Sec. 4.5: square failure with a loss tangent of 0.005 (dB)                               printed 11.6             found 11.560
+PASS Sec. 4.5: circular failure with a loss tangent of 0.005 (dB)                             printed 10.7             found 10.700
+PASS Table 3: surfaces which meet 10 dB                                                       printed 1987             found 1987
+PASS Table 3: C = 0.36, smallest tile                                                         printed 1.14             found 1.1384
+PASS Table 3: C = 0.36, accepted                                                              printed 952              found 952
+PASS Table 3: C = 0.36, failures                                                              printed 31               found 31
+PASS Table 3: C = 0.36, failures (%)                                                          printed 3.3              found 3.256
+PASS Table 3: C = 0.40, smallest tile                                                         printed 1.26             found 1.2649
+PASS Table 3: C = 0.40, accepted                                                              printed 798              found 798
+PASS Table 3: C = 0.40, failures                                                              printed 7                found 7
+PASS Table 3: C = 0.40, failures (%)                                                          printed 0.9              found 0.877
+PASS Table 3: C = 0.50, smallest tile                                                         printed 1.58             found 1.5811
+PASS Table 3: C = 0.50, accepted                                                              printed 562              found 562
+PASS Table 3: C = 0.50, failures                                                              printed 2                found 2
+PASS Table 3: C = 0.50, failures (%)                                                          printed 0.4              found 0.356
+PASS Table 3: C = 0.60, smallest tile                                                         printed 1.90             found 1.8974
+PASS Table 3: C = 0.60, accepted                                                              printed 414              found 414
+PASS Table 3: C = 0.60, failures                                                              printed 1                found 1
+PASS Table 3: C = 0.60, failures (%)                                                          printed 0.2              found 0.242
+PASS Table 3: C = 0.70, smallest tile                                                         printed 2.21             found 2.2136
+PASS Table 3: C = 0.70, accepted                                                              printed 294              found 294
+PASS Table 3: C = 0.70, failures                                                              printed 0                found 0
+PASS Table 3: C = 0.70, failures (%)                                                          printed 0.0              found 0.000
+PASS Sec. 4.5: surfaces which meet 10 dB above the curve (%)                                  printed 72               found 71.82
+PASS Sec. 4.5: surfaces which meet 10 dB accepted with C = 0.50 (%)                           printed 28               found 28.18
+PASS Sec. 4.5: equation (7) accepts (%)                                                       printed 39               found 38.64
+PASS Sec. 4.5: failures of equation (7) in the second half (%)                                printed 0.9              found 0.866
+PASS Sec. 4.5: selected constant close to 0.40                                                printed 0.40             found 0.40
+PASS Sec. 4.5: window with a smallest tile accepts (%)                                        printed 39               found 38.70
+PASS Sec. 4.5: its failures (%)                                                               printed 1.1              found 1.099
+PASS Sec. 4.5: a phase window alone or a smallest tile alone accepts (%)                      printed < 1              found 0.01, 0.07
+PASS Sec. 4.5: no failure allowed, window with a smallest tile (%)                            printed 34               found 33.55
+PASS Sec. 4.5: no failure allowed, equation (7) (%)                                           printed 21               found 21.38
+PASS Sec. 4.5: the largest window without a failure begins at                                 printed 2.4              found 2.400
+PASS Sec. 1, Table 1: smallest tile at the lower end of the bands                             printed 0.39             found 0.3900
+PASS Sec. 1, Table 1: largest tile at the lower end of the bands                              printed 2.0              found 2.000
+PASS Sec. 4.5: published tiles below the start of this window                                 printed all              found yes
+
+--- Section 4.6 and Figure 7: band of a fixed surface
+PASS Sec. 4.6: pairs of cells                                                                 printed 60               found 60
+PASS Sec. 4.6: lossless surfaces of the first group, different pairs                          printed all              found yes
+PASS Sec. 4.6: median width of the predicted band (f0)                                        printed 0.23             found 0.2250
+PASS Sec. 4.6: bands which reach the limits of the scan                                       printed 28               found 28
+PASS Abstract, Sec. 4.6, 6: points which meet 10 dB, n cells (%)                              printed 46               found 46.21
+PASS Abstract, Sec. 4.6, 6: points which meet 10 dB, 2n cells (%)                             printed 84               found 84.21
+PASS Sec. 4.6: surfaces which meet 10 dB over the complete band, n cells                      printed 0                found 0
+PASS Sec. 4.6: the same with 2n cells                                                         printed 4                found 4
+PASS Sec. 4.6: the larger tile is better / equal / worse                                      printed 57/2/1           found 57/2/1
+PASS Sec. 4.6: lower half of the band, n cells (%)                                            printed 28               found 27.75
+PASS Sec. 4.6: upper half of the band, n cells (%)                                            printed 65               found 64.90
+PASS Sec. 3.1: points repeated with seven functions                                           printed 220              found 220
+PASS Sec. 3.1: changed decisions                                                              printed 1                found 1
+PASS Sec. 4.6, Fig. 7(a): lower end of the predicted band (f0)                                printed 0.84             found 0.8425
+PASS Sec. 4.6, Fig. 7(a): upper end (f0)                                                      printed 1.08             found 1.0800
+PASS Sec. 4.6: surface with n = 8 meets 10 dB in (% of the band)                              printed 73               found 72.92
+PASS Sec. 4.6: the surface with n = 4 misses 10 dB at the lower end and in the middle         printed yes              found yes
+PASS Fig. 7(a): n                                                                             printed 4                found 4.00
+PASS Fig. 7(a): tile_size                                                                     printed 1.22             found 1.2247
+PASS Fig. 7(a): period                                                                        printed 0.3062           found 0.306185
+PASS Fig. 7(a): thickness                                                                     printed 0.0382           found 0.038188
+PASS Fig. 7(a): permittivity                                                                  printed 2.696            found 2.69635
+PASS Fig. 7(a): w1_over_p                                                                     printed 0.7640           found 0.763994
+PASS Fig. 7(a): w2_over_p                                                                     printed 0.9128           found 0.912769
+PASS Fig. 7(a): tile size with 2n cells                                                       printed 2.45             found 2.4495
+
+--- Section 4.7 and Figure 8: oblique incidence and finite arrays
+PASS Sec. 4.7, Fig. 8(a): 15 deg TE, surfaces                                                 printed 100              found 100
+PASS Sec. 4.7, Fig. 8(a): 15 deg TE, failures                                                 printed 41               found 41
+PASS Sec. 4.7, Fig. 8(a): 15 deg TM, surfaces                                                 printed 100              found 100
+PASS Sec. 4.7, Fig. 8(a): 15 deg TM, failures                                                 printed 44               found 44
+PASS Sec. 4.7, Fig. 8(a): 30 deg TE, surfaces                                                 printed 100              found 100
+PASS Sec. 4.7, Fig. 8(a): 30 deg TE, failures                                                 printed 51               found 51
+PASS Sec. 4.7, Fig. 8(a): 30 deg TM, surfaces                                                 printed 100              found 100
+PASS Sec. 4.7, Fig. 8(a): 30 deg TM, failures                                                 printed 47               found 47
+PASS Sec. 4.7: tile size and phase deviation of these surfaces                                printed 1-1.5, <= 37     found 1.001-1.499, 36.88
+PASS Sec. 4.7: sample of the first group                                                      printed 100              found 100
+PASS Sec. 4.7: finite arrays which miss 10 dB                                                 printed 49               found 49
+PASS Sec. 4.7: infinite surfaces which miss 10 dB                                             printed 50               found 50
+PASS Sec. 4.7: same decision                                                                  printed 97               found 97
+
+--- Figure 1 and Section 5: the example surface
+PASS Fig. 1: p                                                                                printed 0.26912          found 0.2691191
+PASS Fig. 1: h                                                                                printed 0.08611          found 0.0861070
+PASS Fig. 1: permittivity                                                                     printed 3.7136           found 3.713561
+PASS Fig. 1: w1/p                                                                             printed 0.55734          found 0.5573385
+PASS Fig. 1: w2/p                                                                             printed 0.89028          found 0.8902779
+PASS Fig. 1: a                                                                                printed 1.08             found 1.0765
+PASS Fig. 1: n                                                                                printed 4                found 4
+PASS Fig. 1, Sec. 5: reduction (dB)                                                           printed 9.4              found 9.359
+PASS Sec. 5: phase deviation (deg)                                                            printed 9.5              found 9.481
+PASS Fig. 1: phase difference of the cells (deg)                                              printed 170.5            found 170.519
+PASS Fig. 1: angle of the diagonal lobes (deg)                                                printed 41               found 41.06
+PASS Fig. 1(b): shares of all patches in the period                                           printed 100 %            found 100.000000
+PASS Sec. 5: the margin accepts no pair at this size                                          printed none             found None
+
+249 of 249 checks PASS, 0 FAIL  (1.5 s)

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the article and this record."
+title: "Tile size and the 180° ± 37° phase rule of checkerboard metasurfaces: data and code"
+type: dataset
+authors:
+  - family-names: "Celik"
+    given-names: "Suleyman Burak"
+    orcid: "https://orcid.org/0000-0001-9081-1146"
+    affiliation: "Secretariat of Defence Industries (SSB)"
+version: "1.0.0"
+doi: 10.5281/zenodo.25760832
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Full-wave solutions of 3030 checkerboard metasurfaces with square and circular patches at normal incidence, with the reflection of their uniform cells, the coupling error and its division into two stripe surfaces; stripe errors of 35 families of cells for tiles between 4 and 16 wavelengths and the guided waves of the cells; frequency scans of 60 surfaces with two tile sizes; 400 surfaces at oblique incidence; 100 finite arrays; and three-dimensional finite element results. A small Python module gives the phase margin for a given tile size, the solvers can be applied to other surfaces from the command line, and one script recomputes the printed numbers of the article."
+keywords:
+  - checkerboard metasurface
+  - radar cross section reduction
+  - artificial magnetic conductor
+  - mutual coupling
+  - surface wave
+  - method of moments
+references:
+  - type: article
+    title: "Tile size and the 180° ± 37° phase rule in checkerboard metasurfaces for radar cross section reduction"
+    authors:
+      - family-names: "Celik"
+        given-names: "Suleyman Burak"
+    year: 2026
