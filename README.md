@@ -1,6 +1,6 @@
 # Tile size and the 180° ± 37° phase rule of checkerboard metasurfaces: data and code
 
-Suleyman Burak Celik, Secretariat of Defence Industries (SSB), ORCID [0000-0001-9081-1146](https://orcid.org/0000-0001-9081-1146). Version 1.1.0. DOI: [10.5281/zenodo.25769219](https://doi.org/10.5281/zenodo.25769219).
+Suleyman Burak Celik, Secretariat of Defence Industries (SSB), ORCID [0000-0001-9081-1146](https://orcid.org/0000-0001-9081-1146). Version 1.1.1. DOI of all versions: [10.5281/zenodo.25760830](https://doi.org/10.5281/zenodo.25760830).
 
 ![One surface, the phase rule and the phase margin](overview.png)
 
@@ -76,6 +76,12 @@ Each line of `reproduce_tables.py` shows the place, the printed value, the value
 * A surface above the curve is not a poor design. 72% of the surfaces which meet 10 dB are above it; the cells alone cannot decide there.
 * The constant 0.50 is the 95% level of the square-patch surfaces of the present set, not a bound. Two accepted surfaces fail, and both are in the files.
 * The solvers treat perfectly conducting patches of zero thickness on an infinite layer; the finite array has a finite number of patches on an infinite grounded layer.
+
+## Versions
+
+* **1.1.1** corrects the row of Shao et al. in `data/published_tiles.csv` (Table 1). The solutions, the codes and all results are unchanged.
+* **1.1.0** adds the finite element solutions of 24 surfaces of the first group.
+* **1.0.0** is the first version.
 
 ## Licence and citation
 

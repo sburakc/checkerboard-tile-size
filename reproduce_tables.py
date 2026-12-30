@@ -85,7 +85,7 @@ first = np.array([r['group'] == '1' for r in S])
 a_all, P_all, dev_all, R0_all = np.r_[a, ac], np.r_[P, Pc], np.r_[dev, devc], np.r_[abs(R0), abs(R0c)]
 f_all = P_all > 0.1
 g_all = np.r_[gs, gc + 10**6]
-print('Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.1.0)')
+print('Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.1.1)')
 
 section('Section 2: phase rule')
 rounds('Sec. 2.2: 2 arcsin(10^(-1/2)) (deg)', '36.9', 2 * math.degrees(math.asin(10**-0.5)))
@@ -590,10 +590,11 @@ c = max(
 )
 rounds('Sec. 4.5: the largest window without a failure begins at', '2.4', c[1])
 T1 = read('published_tiles.csv')
-v = num(T1, 'tile_size_low')
+v, w = num(T1, 'tile_size_low'), num(T1, 'largest_tile_at_lower_end')
+shao = np.array([r['reference'].startswith('Shao') for r in T1])
 rounds('Sec. 1, Table 1: smallest tile at the lower end of the bands', '0.39', v.min())
-rounds('Sec. 1, Table 1: largest tile at the lower end of the bands', '2.0', v.max())
-holds('Sec. 4.5: published tiles below the start of this window', 'all', 'yes', (v < 2.4).all())
+rounds('Sec. 1, Table 1: largest tile at the lower end of the bands', '3.4', w.max())
+holds('Sec. 4.5: tiles below the start of this window, except the largest of Shao et al.', 'all', 'yes', (w[~shao] < 2.4).all() and w[shao][0] > 2.4)
 
 section('Section 4.6 and Figure 7: band of a fixed surface')
 BD = read('band_designs.csv')

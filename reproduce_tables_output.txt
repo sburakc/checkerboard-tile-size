@@ -1,4 +1,4 @@
-Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.1.0)
+Reproduction of the numbers of the article from data/ (checkerboard-tile-size 1.1.1)
 
 --- Section 2: phase rule
 PASS Sec. 2.2: 2 arcsin(10^(-1/2)) (deg)                                                      printed 36.9             found 36.870
@@ -215,8 +215,8 @@ PASS Sec. 4.5: no failure allowed, window with a smallest tile (%)              
 PASS Sec. 4.5: no failure allowed, equation (7) (%)                                           printed 21               found 21.38
 PASS Sec. 4.5: the largest window without a failure begins at                                 printed 2.4              found 2.400
 PASS Sec. 1, Table 1: smallest tile at the lower end of the bands                             printed 0.39             found 0.3900
-PASS Sec. 1, Table 1: largest tile at the lower end of the bands                              printed 2.0              found 2.000
-PASS Sec. 4.5: published tiles below the start of this window                                 printed all              found yes
+PASS Sec. 1, Table 1: largest tile at the lower end of the bands                              printed 3.4              found 3.430
+PASS Sec. 4.5: tiles below the start of this window, except the largest of Shao et al.        printed all              found yes
 
 --- Section 4.6 and Figure 7: band of a fixed surface
 PASS Sec. 4.6: pairs of cells                                                                 printed 60               found 60
@@ -275,4 +275,4 @@ PASS Fig. 1: angle of the diagonal lobes (deg)                                  
 PASS Fig. 1(b): shares of all patches in the period                                           printed 100 %            found 100.000000
 PASS Sec. 5: the margin accepts no pair at this size                                          printed none             found None
 
-253 of 253 checks PASS, 0 FAIL  (1.5 s)
+253 of 253 checks PASS, 0 FAIL  (1.4 s)
